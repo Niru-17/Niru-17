@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Niresh Vaz</h1>
-<h3 align="center">A ardent Python Full Stack developer</h3>
+<h3 align="center">An Ardent Python Full Stack developer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=niru-17&label=Profile%20views&color=0e75b6&style=flat" alt="niru-17" /> </p>
 
@@ -18,7 +18,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/niresh vaz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="niresh vaz" height="30" width="40" /></a>
-<a href="https://instagram.com/niru.-17" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="niru.-17" height="30" width="40" /></a>
+<a href="https://instagram.com/-.niru.-17.-" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="-.niru.-17.-" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -27,4 +27,3 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=niru-17&show_icons=true&locale=en&layout=compact" alt="niru-17" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=niru-17&show_icons=true&locale=en" alt="niru-17" /></p>
-
